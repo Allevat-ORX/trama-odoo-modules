@@ -117,3 +117,15 @@ class TramaExpenseInvoice(models.Model):
         for rec in self:
             rec.state = 'draft'
         return True
+
+    def action_view_expense(self):
+        """Abre el gasto de sociedad vinculado a esta factura."""
+        self.ensure_one()
+        return {
+            'type': 'ir.actions.act_window',
+            'name': 'Gasto de Sociedad',
+            'res_model': 'trama.society.expense',
+            'res_id': self.expense_id.id,
+            'view_mode': 'form',
+            'target': 'current',
+        }

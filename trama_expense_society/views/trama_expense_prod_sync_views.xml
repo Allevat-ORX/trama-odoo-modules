@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Botón "Enviar a Odoo Producción" en hr.expense -->
+    <record id="hr_expense_form_inherit_prod_sync" model="ir.ui.view">
+        <field name="name">hr.expense.form.inherit.prod.sync</field>
+        <field name="model">hr.expense</field>
+        <field name="inherit_id" ref="hr_expense.hr_expense_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_send_to_production"
+                        string="Enviar a Odoo Producción"
+                        type="object"
+                        class="btn-secondary"
+                        invisible="production_sent"
+                        groups="trama_expense_society.group_trama_society_manager"
+                        confirm="¿Enviar este gasto a Odoo Producción?"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <field name="production_sent" invisible="1"/>
+                <group string="Envío a Odoo Producción" invisible="not production_sent">
+                    <field name="production_expense_id" readonly="1"/>
+                    <field name="production_sent_at" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

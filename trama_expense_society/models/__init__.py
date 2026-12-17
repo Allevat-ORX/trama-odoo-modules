@@ -10,3 +10,4 @@ from . import trama_transaction_share
 from . import trama_bank_import_batch
 from . import trama_personal_income
 from . import trama_expense_bridge
+from . import trama_expense_prod_sync
