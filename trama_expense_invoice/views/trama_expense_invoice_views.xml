@@ -115,7 +115,7 @@
     <!-- Menu Item -->
     <menuitem id="trama_expense_invoice_menu"
               name="Factures de Proveïdor"
-              parent="trama_expense_society.trama_society_expense_menu_root"
+              parent="trama_expense_society.menu_trama_society_root"
               action="trama_expense_invoice_action"
               sequence="20"/>
 
