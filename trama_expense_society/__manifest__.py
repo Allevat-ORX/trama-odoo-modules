@@ -1,6 +1,6 @@
 {
     'name': 'Trama - Gastos de Sociedad',
-    'version': '1.7.1',
+    'version': '1.8.0',
     'category': 'Accounting',
     'summary': 'Gestion de gastos y aportaciones entre socios con presupuestos por categoria y transacciones personales',
     'description': """
@@ -40,6 +40,7 @@
         'wizard/trama_expense_bridge_wizard.xml',
         'wizard/trama_expense_sheet_bridge_wizard.xml',
         'views/trama_expense_bridge_views.xml',
+        'views/trama_expense_prod_sync_views.xml',
         'views/trama_society_menu.xml',
     ],
     'demo': [],
